@@ -1,7 +1,7 @@
-# Monthly PRs for the Actions. Add the Swift package ecosystem
-# (`swift`) once Package.swift exists. Minor and patch bumps merge on
-# their own once the required `secrets` check passes
-# (workflows/dependabot-automerge.yml); majors wait for a human.
+# Monthly PRs for the Actions. Add the Swift package ecosystem (`swift`)
+# once Package.swift exists. Every bump, a major included, merges on its own
+# once the required `secrets` check passes
+# (workflows/dependabot-automerge.yml).
 version: 2
 updates:
   - package-ecosystem: github-actions
